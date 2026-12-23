@@ -1,0 +1,11 @@
+Dossier des échantillons vidéo du site DreamLab Business.
+
+Pour ajouter un échantillon :
+1. Compresser la vidéo en MP4 (H.264 + AAC), idéalement moins de 15 Mo, pour qu'elle charge vite sur mobile.
+   Exemple de compression : ffmpeg -i source.mp4 -vf "scale=-2:1280" -c:v libx264 -crf 26 -preset slow -c:a aac -b:a 96k -movflags +faststart videos/echantillon-01.mp4
+   (pour une vidéo horizontale 16:9 : -vf "scale=1280:-2")
+2. Facultatif : extraire une image d'aperçu (poster) :
+   ffmpeg -ss 00:00:01 -i videos/echantillon-01.mp4 -frames:v 1 -q:v 3 videos/echantillon-01.jpg
+3. Dans index.html, section « realisations », remplacer un bloc <figure class="video-card ... video-slot"> par le modèle indiqué en commentaire juste au-dessus de la grille.
+
+Ne pas publier la vidéo d'un client ou d'un prospect sans son accord.
