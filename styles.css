@@ -325,7 +325,7 @@ h3 { font-size: 1.2rem; }
   position: relative; width: 100%; aspect-ratio: 720 / 1072; overflow: hidden; background: #000;
   -webkit-touch-callout: none; -webkit-user-select: none; user-select: none;
 }
-.video-film .dl-player video {
+.dl-player video {
   position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: contain; background: #000;
   pointer-events: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
 }
@@ -408,3 +408,7 @@ h3 { font-size: 1.2rem; }
 .dl-player:fullscreen .dl-controls, .dl-player:-webkit-full-screen .dl-controls, .dl-player.dl-fs-fallback .dl-controls {
   padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
 }
+
+/* Annonce-ticket YCM : format horizontal 16:9 d'origine */
+.video-ycm .dl-player { aspect-ratio: 16 / 9; }
+.video-ycm .dl-player video { max-height: none; }
