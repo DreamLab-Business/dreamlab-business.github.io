@@ -400,6 +400,9 @@ h3 { font-size: 1.2rem; }
   .dl-time { font-size: 0.7rem; }
 }
 
+/* Réalisations verticales : format 9:16 d'origine */
+.video-vertical .dl-player { aspect-ratio: 9 / 16; }
+
 /* Plein écran du conteneur personnalisé */
 .dl-player:fullscreen, .dl-player:-webkit-full-screen, .dl-player.dl-fs-fallback {
   width: 100vw; height: 100vh; aspect-ratio: auto; background: #000;
